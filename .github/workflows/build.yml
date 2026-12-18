@@ -40,7 +40,7 @@ jobs:
       - name: Build
         run: |
           cd "$PROJECT_DIR"
-          /tmp/gradle-2.14.1/bin/gradle setupCIWorkspace build --stacktrace
+          /tmp/gradle-4.4.1/bin/gradle setupCIWorkspace build --stacktrace
       - uses: actions/upload-artifact@v6
         with:
           name: AllCommands-JAR
